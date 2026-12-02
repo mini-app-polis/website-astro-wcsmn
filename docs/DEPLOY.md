@@ -1,6 +1,11 @@
 # Deploy (Cloudflare Pages)
 
-The site is a static Astro build deployed to Cloudflare Pages.
+The site is a static Astro build deployed to Cloudflare Pages by CI: the
+canonical pipeline from `mini-app-polis/.github` (`.github/workflows/ci.yml`)
+builds it and uploads `dist`, the dev site from `dev` and production, after a
+release, from `main`. Pages' own Git builds are off, so the project settings
+below describe the site, not a build Pages runs. The build values come from
+repository variables synced from Doppler by `infra`.
 
 ## Project settings
 
@@ -20,12 +25,11 @@ canonical URLs) and `@astrojs/sitemap` emits `/sitemap-index.xml`, which
 
 | Variable | Used for |
 | --- | --- |
-| `GOOGLE_CALENDAR_PUBLIC_API_KEY` | The homepage custom calendar fetches events from the Google Calendar API with this key. **Set it in Cloudflare Pages** (and locally in `.env`). |
-| `CF_PAGES_BRANCH` | Footer version: `main` shows the release version; other branches show `dev@<branch>`. Set automatically by Cloudflare. |
-| `CF_PAGES_COMMIT_SHA` | Short SHA in the footer. Set automatically by Cloudflare. |
+| `GOOGLE_CALENDAR_PUBLIC_API_KEY` | The homepage custom calendar fetches events from the Google Calendar API with this key. Set in Doppler (`prd`); infra syncs it to the repository (and locally in `.env`). |
+| `CF_PAGES_BRANCH` | Footer version: `main` shows the release version; other branches show `dev@<branch>`. Set by CI's build (`ci.yml`). |
+| `CF_PAGES_COMMIT_SHA` | Short SHA in the footer. Set by CI's build. |
 
-Only `GOOGLE_CALENDAR_PUBLIC_API_KEY` needs manual setup; the `CF_PAGES_*` vars
-are provided by Cloudflare. See `src/lib/build.ts` and [RELEASING.md](RELEASING.md).
+See `src/lib/build.ts` and [RELEASING.md](RELEASING.md).
 
 ### Google Calendar API key setup
 
@@ -38,18 +42,18 @@ browser key). Lock it down in the Google Cloud Console:
    - API restriction → Google Calendar API only.
 2. Each organization's Google Calendar must be **public** ("Make available to
    public") for its events to be readable.
-3. Add the key as `GOOGLE_CALENDAR_PUBLIC_API_KEY` in Cloudflare Pages →
-   Settings → Environment variables (Production and Preview).
+3. Set the key as `GOOGLE_CALENDAR_PUBLIC_API_KEY` in Doppler (`prd`); infra
+   syncs it to the repository's variables, which the build reads.
 
 Without the key the homepage shows a graceful notice and the `<noscript>`
 Google-embed fallback; the rest of the site is unaffected. See `.env.example`.
 
 ## Deploys and the version line
 
-Every push to `main` triggers a Cloudflare deploy. Because releases are
-automated (see [RELEASING.md](RELEASING.md)), a typical release produces two
-deploys: one for your change, and one for the semantic-release commit that bumps
-`package.json`. The footer reflects the new version after that second deploy.
+A release on `main` is deployed once, by CI. The site is built from the
+merged commit, before semantic-release's commit bumps `package.json`, so the
+footer shows the version that commit declared: the release before this one.
+The commit SHA beside it is this release's.
 
 ## The contact form
 

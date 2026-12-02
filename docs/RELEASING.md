@@ -34,19 +34,14 @@ it as a `feat` or `fix`.
 - `.github/workflows/ci.yml` (`release` job) — runs on push to `main`, Node 22 (required
   by semantic-release v25), using the default `GITHUB_TOKEN`.
 
-## Why `[skip actions]`, not `[skip ci]`
+## The release commit is `[skip ci]`
 
-The release commit is marked `[skip actions]` (ecosystem-standards VER-009):
-
-- It stops GitHub Actions from running the pipeline again on the release
-  commit, which would find nothing to release.
-- Cloudflare Pages watches the repo independently and skips commits marked
-  `[skip ci]`, but not `[skip actions]`, so it **does** deploy the release
-  commit. We need it to, because the deployed footer version comes from
-  `package.json`, which the release commit updates.
-
-The trade-off: each release produces two Cloudflare deploys (your change, then
-the version-bump commit). The version ends up correct after the second deploy.
+The release commit is marked `[skip ci]` (ecosystem-standards VER-009), so
+GitHub Actions does not run the pipeline again on it, which would find
+nothing to release. Cloudflare Pages no longer builds on a push, so nothing
+deploys the release commit: the deployed site is the one the pipeline built
+from the merged commit, whose footer shows the version that commit declared
+(see [DEPLOY.md](DEPLOY.md)).
 
 > If `main` is ever branch-protected and semantic-release is switched to a PAT
 > to push through it, a PAT push **will** re-trigger the workflow — you'd then
