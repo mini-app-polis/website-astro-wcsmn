@@ -1,3 +1,15 @@
+# [2.5.0](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.16...v2.5.0) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump the minor-and-patch group with 2 updates ([4cbb370](https://github.com/mini-app-polis/website-astro-wcsmn/commit/4cbb370969f4d248c8f289595dd019458936c3b2))
+
+
+### Features
+
+* **ci:** build, test, release and deploy the site through the canonical pipeline ([bd3840e](https://github.com/mini-app-polis/website-astro-wcsmn/commit/bd3840ee7a9522c4cfd5fbb166b873cd2d16783c))
+
 ## [2.4.16](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.15...v2.4.16) (2026-11-23)
 
 
