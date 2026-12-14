@@ -1,3 +1,10 @@
+## [2.5.1](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.0...v2.5.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump the minor-and-patch group with 2 updates ([9712e4e](https://github.com/mini-app-polis/website-astro-wcsmn/commit/9712e4e582c1d9de84d902cc85d231aa2a145e7b))
+
 # [2.5.0](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.16...v2.5.0) (2026-12-02)
 
 
