@@ -1,3 +1,10 @@
+## [2.5.2](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.1...v2.5.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** patch vulnerable dependencies (semver) ([6e4c717](https://github.com/mini-app-polis/website-astro-wcsmn/commit/6e4c71734e09849e810a01a44f6a8e13c0b499a4))
+
 ## [2.5.1](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.0...v2.5.1) (2026-12-14)
 
 
