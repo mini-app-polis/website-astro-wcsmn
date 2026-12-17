@@ -1,3 +1,64 @@
+## [2.5.1](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.0...v2.5.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump the minor-and-patch group with 2 updates ([9712e4e](https://github.com/mini-app-polis/website-astro-wcsmn/commit/9712e4e582c1d9de84d902cc85d231aa2a145e7b))
+
+# [2.5.0](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.16...v2.5.0) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump the minor-and-patch group with 2 updates ([4cbb370](https://github.com/mini-app-polis/website-astro-wcsmn/commit/4cbb370969f4d248c8f289595dd019458936c3b2))
+
+
+### Features
+
+* **ci:** build, test, release and deploy the site through the canonical pipeline ([bd3840e](https://github.com/mini-app-polis/website-astro-wcsmn/commit/bd3840ee7a9522c4cfd5fbb166b873cd2d16783c))
+
+## [2.4.16](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.15...v2.4.16) (2026-11-23)
+
+
+### Bug Fixes
+
+* **deps:** bump the minor-and-patch group with 2 updates ([7d30272](https://github.com/mini-app-polis/website-astro-wcsmn/commit/7d3027267304c77066934bc6b4f81567ce440e2a))
+
+## [2.4.15](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.14...v2.4.15) (2026-11-17)
+
+
+### Bug Fixes
+
+* **security:** except picomatch GHSA-fc5q-39xc-vjpf and drop the cleared http-cache-semantics entry ([e1f2f19](https://github.com/mini-app-polis/website-astro-wcsmn/commit/e1f2f194629db1089beed63fc891fab27aa44656))
+
+## [2.4.14](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.13...v2.4.14) (2026-11-16)
+
+
+### Bug Fixes
+
+* **deps:** bump astro from 7.4.4 to 7.4.7 in the minor-and-patch group ([87e7a14](https://github.com/mini-app-polis/website-astro-wcsmn/commit/87e7a14ac81556d7615a84d58c7fed0813c58262))
+
+## [2.4.13](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.12...v2.4.13) (2026-11-08)
+
+
+### Bug Fixes
+
+* **deps:** bump astro from 7.4.2 to 7.4.4 in the minor-and-patch group ([62152f2](https://github.com/mini-app-polis/website-astro-wcsmn/commit/62152f29faf9fb451d2dd9e71eaa938695ecf6c6))
+
+## [2.4.12](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.11...v2.4.12) (2026-11-01)
+
+
+### Bug Fixes
+
+* **deps:** bump the minor-and-patch group with 2 updates ([ce397b7](https://github.com/mini-app-polis/website-astro-wcsmn/commit/ce397b76f4d9a3426d2e06f263ea2d740fff14d8))
+
+## [2.4.11](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.10...v2.4.11) (2026-10-26)
+
+
+### Bug Fixes
+
+* post the contact form to the environment's API, link the current repository, and type-check in CI ([f5c387e](https://github.com/mini-app-polis/website-astro-wcsmn/commit/f5c387ec1d6ffc5d6f35d64c31c5c045423051e3))
+
 ## [2.4.10](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.4.9...v2.4.10) (2026-10-25)
 
 
