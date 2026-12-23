@@ -1,3 +1,9 @@
+## [2.5.4](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.3...v2.5.4) (2026-12-23)
+
+### Bug Fixes
+
+* **deps:** patch vulnerable dependencies (domutils) ([bdecb73](https://github.com/mini-app-polis/website-astro-wcsmn/commit/bdecb73d0bc94d96f8f2111b9944c6a3e0deb3e3))
+
 ## [2.5.3](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.2...v2.5.3) (2026-12-20)
 
 
