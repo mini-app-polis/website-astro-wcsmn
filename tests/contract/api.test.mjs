@@ -11,9 +11,11 @@
 // When the form gains or renames a field, change FORM to match. See
 // harness.mjs for the guard and why this suite is read-only.
 
-import { test } from "node:test";
+import { before, test } from "node:test";
 import assert from "node:assert/strict";
-import { call, expectError } from "./harness.mjs";
+import { call, expectError, waitUntilReady } from "./harness.mjs";
+
+before(() => waitUntilReady());
 
 // The fields contact.astro submits, less cf-turnstile-response.
 const FORM = {
