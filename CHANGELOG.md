@@ -1,3 +1,9 @@
+## [2.5.5](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.4...v2.5.5) (2026-12-28)
+
+### Bug Fixes
+
+* **deps:** bump astro from 7.5.1 to 7.5.2 in the dependencies group ([8d83108](https://github.com/mini-app-polis/website-astro-wcsmn/commit/8d83108379a59c4022a2bc10cb1bc057636a9092))
+
 ## [2.5.4](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.3...v2.5.4) (2026-12-23)
 
 ### Bug Fixes
