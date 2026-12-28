@@ -7,10 +7,13 @@ import { getBuildInfo } from '../lib/build';
 interface Props {
   title: string;
   description?: string;
+  noindex?: boolean;
 }
 
-const { title, description = 'A community resource for West Coast Swing in Minnesota.' } = Astro.props;
+const { title, description = 'A community resource for West Coast Swing in Minnesota.', noindex = false } = Astro.props;
 const fullTitle = title === 'WCS Minnesota' ? title : `${title} — WCS Minnesota`;
+const canonical = new URL(pagePath(Astro.url.pathname), Astro.site).href;
+const ogImage = new URL('/og/default.png', Astro.site).href;
 const year = new Date().getFullYear();
 const build = getBuildInfo();
 ---
@@ -23,7 +26,8 @@ const build = getBuildInfo();
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#dd4462" />
-    <link rel="canonical" href={new URL(pagePath(Astro.url.pathname), Astro.site).href} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
 
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -33,6 +37,14 @@ const build = getBuildInfo();
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="WCS Minnesota" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="WCS Minnesota: West Coast Swing events and organizations across Minnesota" />
+    <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

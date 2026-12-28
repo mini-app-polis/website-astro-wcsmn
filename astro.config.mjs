@@ -12,5 +12,5 @@ export default defineConfig({
   // which Cloudflare Pages serves at /sets, redirecting /sets/ to it.
   trailingSlash: 'never',
   build: { format: 'file' },
-  integrations: [requireEnv(['PUBLIC_API_URL', 'PUBLIC_TURNSTILE_SITE_KEY']), sitemap()],
+  integrations: [requireEnv(['PUBLIC_API_URL', 'PUBLIC_TURNSTILE_SITE_KEY']), sitemap({ filter: (page) => new URL(page).pathname !== '/thanks' })],
 });
