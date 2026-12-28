@@ -1,3 +1,9 @@
+# [2.6.0](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.5...v2.6.0) (2026-12-28)
+
+### Features
+
+* **urls:** serve pages without a trailing slash ([196e6a6](https://github.com/mini-app-polis/website-astro-wcsmn/commit/196e6a6361bc4ead9a51b3d94b3f21708d53a7d3))
+
 ## [2.5.5](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.4...v2.5.5) (2026-12-28)
 
 ### Bug Fixes
