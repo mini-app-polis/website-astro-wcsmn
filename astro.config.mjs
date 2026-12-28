@@ -8,6 +8,9 @@ import requireEnv from './integrations/require-env.mjs';
 export default defineConfig({
   site: 'https://wcsmn.com',
   output: 'static',
-  trailingSlash: 'ignore',
+  // Addresses have no slash at the end: each page is one file (sets.html),
+  // which Cloudflare Pages serves at /sets, redirecting /sets/ to it.
+  trailingSlash: 'never',
+  build: { format: 'file' },
   integrations: [requireEnv(['PUBLIC_API_URL', 'PUBLIC_TURNSTILE_SITE_KEY']), sitemap()],
 });

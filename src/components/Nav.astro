@@ -14,7 +14,7 @@ const nav: NavItem[] = topNav.map((item) =>
         ...item,
         submenu: orgs.map((o) => ({
           text: o.name,
-          url: `/organizations/${o.slug}/`,
+          url: `/organizations/${o.slug}`,
         })),
       }
     : item

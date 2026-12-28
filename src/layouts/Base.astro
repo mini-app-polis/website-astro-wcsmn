@@ -1,4 +1,5 @@
 ---
+import { pagePath } from '../lib/url';
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import { getBuildInfo } from '../lib/build';
@@ -22,7 +23,7 @@ const build = getBuildInfo();
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#dd4462" />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
+    <link rel="canonical" href={new URL(pagePath(Astro.url.pathname), Astro.site).href} />
 
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -58,17 +59,17 @@ const build = getBuildInfo();
           </div>
           <nav class="site-footer__nav" aria-label="Explore">
             <h2>Explore</h2>
-            <a href="/organizations/">Organizations</a>
+            <a href="/organizations">Organizations</a>
             <a href="/#calendar">Calendar</a>
-            <a href="/community-resources/">Resources</a>
-            <a href="/faq/">FAQ</a>
+            <a href="/community-resources">Resources</a>
+            <a href="/faq">FAQ</a>
           </nav>
           <nav class="site-footer__nav" aria-label="Contribute">
             <h2>Contribute</h2>
-            <a href="/contributions/add-event/">Add an event</a>
-            <a href="/contributions/add-organization/">Add an organization</a>
-            <a href="/contributions/contributors/">Contributors</a>
-            <a href="/contact/">Contact</a>
+            <a href="/contributions/add-event">Add an event</a>
+            <a href="/contributions/add-organization">Add an organization</a>
+            <a href="/contributions/contributors">Contributors</a>
+            <a href="/contact">Contact</a>
           </nav>
           <nav class="site-footer__nav" aria-label="Community">
             <h2>Community</h2>
