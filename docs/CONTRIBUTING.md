@@ -21,7 +21,7 @@ site-level source on the homepage calendar (see
 show up alongside the org calendars.
 
 If you're not sure where an event belongs, use the
-[Contact page](https://wcsmn.com/contact/) and we'll help place it.
+[Contact page](https://wcsmn.com/contact) and we'll help place it.
 
 ### Adding an organization
 
@@ -50,7 +50,7 @@ export default org;
 
 That's the whole process — no registration step. The new org automatically:
 
-- gets its page at `/organizations/north-shore-swing/`,
+- gets its page at `/organizations/north-shore-swing`,
 - appears on the Organizations index and in the nav submenu,
 - and (if it has a `calendarId`) joins the homepage combined calendar with its
   `calendarColor`.
@@ -67,7 +67,7 @@ Tips:
   schedules). Most orgs leave it `null` and render from the structured fields.
 
 If you'd rather not edit code, submit the details through the
-[Contact page](https://wcsmn.com/contact/).
+[Contact page](https://wcsmn.com/contact).
 
 ## Code contributions
 

@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 const { slug } = Astro.params;
 const org = await getOrganization(slug!);
 if (!org) {
-  return Astro.redirect('/organizations/');
+  return Astro.redirect('/organizations');
 }
 
 const accent = org.calendarColor ?? '#4467dd';
@@ -33,7 +33,7 @@ const calUrl = org.calendarId
     <div class="page-header__accent" style={`background:${accent}`}></div>
     <div class="wrapper">
       <p class="page-header__crumb">
-        <a href="/organizations/">← Organizations</a>
+        <a href="/organizations">← Organizations</a>
       </p>
       <h1><span class="dot" style={`background:${accent}`}></span>{org.name}</h1>
       <p class="page-header__lead">{org.blurb}</p>

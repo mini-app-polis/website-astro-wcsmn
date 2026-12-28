@@ -37,7 +37,7 @@ const orgs = await getOrganizations();
                     class="dot"
                     style={`background:${org.calendarColor ?? '#4467dd'}`}
                   />
-                  <a href={`/organizations/${org.slug}/`}>{org.name}</a>
+                  <a href={`/organizations/${org.slug}`}>{org.name}</a>
                 </h2>
                 <p class="org-card__blurb">{org.blurb}</p>
                 {org.links.length > 0 && (
@@ -62,7 +62,7 @@ const orgs = await getOrganizations();
                     )}
                   </div>
                 )}
-                <a class="org-card__more" href={`/organizations/${org.slug}/`}>
+                <a class="org-card__more" href={`/organizations/${org.slug}`}>
                   View details →
                 </a>
               </div>

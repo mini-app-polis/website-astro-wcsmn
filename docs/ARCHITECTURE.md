@@ -84,7 +84,7 @@ on shared calendars listed in `src/data/site-calendars.ts` as `SiteCalendar`
 records (`{ id, name, calendarId, color }`), served by `getSiteCalendars()`.
 
 They join the homepage's combined view ahead of the org sources and get their
-own legend entry, but they are **not organizations**: no `/organizations/<slug>/`
+own legend entry, but they are **not organizations**: no `/organizations/<slug>`
 page, no entry in the org list or navigation. Today there is one — the shared
 `minnesota.wcs@gmail.com` calendar contributors are asked to invite.
 

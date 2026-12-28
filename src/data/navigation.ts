@@ -10,20 +10,20 @@ export interface NavItem {
 export const topNav: NavItem[] = [
   {
     text: 'Organizations',
-    url: '/organizations/',
+    url: '/organizations',
     // submenu injected at build time from provider
   },
   {
     text: 'Contributions',
-    url: '/contributions/',
+    url: '/contributions',
     submenu: [
-      { text: 'How To Contribute', url: '/contributions/how-to-contribute/' },
-      { text: 'Add Event', url: '/contributions/add-event/' },
-      { text: 'Add Organization', url: '/contributions/add-organization/' },
-      { text: 'Contributors', url: '/contributions/contributors/' },
+      { text: 'How To Contribute', url: '/contributions/how-to-contribute' },
+      { text: 'Add Event', url: '/contributions/add-event' },
+      { text: 'Add Organization', url: '/contributions/add-organization' },
+      { text: 'Contributors', url: '/contributions/contributors' },
     ],
   },
-  { text: 'Resources', url: '/community-resources/' },
-  { text: 'FAQ', url: '/faq/' },
-  { text: 'Contact Us', url: '/contact/' },
+  { text: 'Resources', url: '/community-resources' },
+  { text: 'FAQ', url: '/faq' },
+  { text: 'Contact Us', url: '/contact' },
 ];
