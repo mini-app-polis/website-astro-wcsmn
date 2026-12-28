@@ -1,3 +1,9 @@
+# [2.7.0](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.6.0...v2.7.0) (2026-12-28)
+
+### Features
+
+* **seo:** add a share preview and the missing page descriptions ([92cf6da](https://github.com/mini-app-polis/website-astro-wcsmn/commit/92cf6daef7b371e3e2d65063bf755b6d0e992ede))
+
 # [2.6.0](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.5.5...v2.6.0) (2026-12-28)
 
 ### Features
