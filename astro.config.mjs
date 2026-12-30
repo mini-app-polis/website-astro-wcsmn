@@ -9,7 +9,7 @@ export default defineConfig({
   site: 'https://wcsmn.com',
   output: 'static',
   // Addresses have no slash at the end: each page is one file (sets.html),
-  // which Cloudflare Pages serves at /sets, redirecting /sets/ to it.
+  // which Cloudflare Pages serves at /sets. For /sets/, see public/_redirects.
   trailingSlash: 'never',
   build: { format: 'file' },
   integrations: [requireEnv(['PUBLIC_API_URL', 'PUBLIC_TURNSTILE_SITE_KEY']), sitemap({ filter: (page) => new URL(page).pathname !== '/thanks' })],
