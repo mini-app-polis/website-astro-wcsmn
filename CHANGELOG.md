@@ -1,3 +1,10 @@
+## [2.7.1](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.7.0...v2.7.1) (2026-12-30)
+
+### Bug Fixes
+
+* **review:** address the review's findings on [#71](https://github.com/mini-app-polis/website-astro-wcsmn/issues/71) ([2db68c8](https://github.com/mini-app-polis/website-astro-wcsmn/commit/2db68c891d3a5a48dd1b04b837a88d6b7f76f5ec))
+* **urls:** stop the redirect loop for returning visitors ([0625806](https://github.com/mini-app-polis/website-astro-wcsmn/commit/0625806e5b58c37623a28670c2d674d3ba55b4c2))
+
 # [2.7.0](https://github.com/mini-app-polis/website-astro-wcsmn/compare/v2.6.0...v2.7.0) (2026-12-28)
 
 ### Features
