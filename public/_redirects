@@ -1,9 +1,9 @@
-# Addresses used to end in a slash, and Cloudflare Pages redirected /x to /x/
-# permanently, so browsers of earlier visitors saved that redirect. Pages now
-# redirects /x/ to /x, and the two together loop (ERR_TOO_MANY_REDIRECTS).
-# These rules serve the page at its old address instead, which ends the loop.
-# Only pages that existed when the slash was
-# dropped (December 2026) need one: a new page needs no rule here.
+# Browsers cache an old permanent redirect from /x to /x/, while Pages now
+# redirects /x/ to /x, so the two loop (ERR_TOO_MANY_REDIRECTS).
+# These rules serve the page at the slash address instead, which ends the loop.
+# They must stay for as long as those cached redirects can exist. Every page
+# under src/pages that was already published before the trailing slash was
+# dropped needs a rule; a page added later needs none.
 /community-resources/ /community-resources 200
 /contact/ /contact 200
 /contributions/ /contributions 200
